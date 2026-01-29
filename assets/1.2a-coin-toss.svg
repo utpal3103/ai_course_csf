@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350">
+  <!-- Coin -->
+  <g transform="translate(150, 120)">
+    <!-- Coin shadow -->
+    <ellipse cx="5" cy="5" rx="80" ry="80" fill="#000" opacity="0.3"/>
+    <!-- Coin body -->
+    <circle cx="0" cy="0" r="80" fill="#c9a227"/>
+    <!-- Coin inner -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#8B7820" stroke-width="3"/>
+    <!-- Coin text -->
+    <text x="0" y="10" font-family="serif" font-size="48" fill="#8B7820" text-anchor="middle" font-weight="bold">H</text>
+    <!-- Shine -->
+    <ellipse cx="-30" cy="-30" rx="20" ry="15" fill="#fff" opacity="0.2" transform="rotate(-45)"/>
+  </g>
+
+  <!-- Tally title -->
+  <text x="500" y="60" font-family="monospace" font-size="22" fill="#c9a227" text-anchor="middle" font-weight="bold">10 Tosses</text>
+
+  <!-- Tally marks -->
+  <g transform="translate(350, 100)">
+    <!-- H row -->
+    <text x="0" y="30" font-family="monospace" font-size="28" fill="#4ade80" font-weight="bold">H:</text>
+    <!-- Tally marks for H (8) -->
+    <g transform="translate(60, 10)">
+      <!-- Group of 5 -->
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="15" y1="0" x2="15" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="30" y1="0" x2="30" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="45" y1="0" x2="45" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="-5" y1="15" x2="50" y2="15" stroke="#4ade80" stroke-width="4"/>
+      <!-- Additional 3 -->
+      <line x1="70" y1="0" x2="70" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="85" y1="0" x2="85" y2="30" stroke="#4ade80" stroke-width="4"/>
+      <line x1="100" y1="0" x2="100" y2="30" stroke="#4ade80" stroke-width="4"/>
+    </g>
+    <text x="280" y="30" font-family="monospace" font-size="24" fill="#4ade80">= 8</text>
+
+    <!-- T row -->
+    <text x="0" y="90" font-family="monospace" font-size="28" fill="#888" font-weight="bold">T:</text>
+    <!-- Tally marks for T (2) -->
+    <g transform="translate(60, 70)">
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#888" stroke-width="4"/>
+      <line x1="15" y1="0" x2="15" y2="30" stroke="#888" stroke-width="4"/>
+    </g>
+    <text x="280" y="90" font-family="monospace" font-size="24" fill="#888">= 2</text>
+  </g>
+
+  <!-- Results -->
+  <g transform="translate(400, 230)">
+    <rect x="-180" y="0" width="360" height="80" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <text x="0" y="35" font-family="monospace" font-size="20" fill="#e8e8e8" text-anchor="middle">H H T H H H T H H H</text>
+    <text x="0" y="65" font-family="monospace" font-size="18" fill="#c9a227" text-anchor="middle">80% heads... is the coin biased?</text>
+  </g>
+</svg>

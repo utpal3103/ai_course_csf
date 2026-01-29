@@ -1,0 +1,420 @@
+/* Presentation Styles */
+
+/* Import Space Mono from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111111;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Space Mono', monospace;
+  color: #f5f5f5;
+  overflow: hidden;
+}
+
+/* Main slide container */
+.slide-container {
+  position: relative;
+  width: 92vw;
+  height: 92vh;
+  max-width: 1600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The slide itself */
+.slide {
+  width: 100%;
+  height: 100%;
+  background: #000000;
+  border: 1px solid #c9a227;
+  border-radius: 4px;
+  padding: 50px 70px;
+  position: relative;
+
+  /* Layered shadow for pop-out effect */
+  box-shadow:
+    /* Inner glow - subtle */
+    inset 0 0 30px rgba(201, 162, 39, 0.05),
+    /* Golden glow - close */
+    0 0 10px rgba(201, 162, 39, 0.4),
+    /* Golden glow - medium */
+    0 0 30px rgba(201, 162, 39, 0.2),
+    /* Golden glow - far */
+    0 0 60px rgba(201, 162, 39, 0.1),
+    /* Drop shadow - depth */
+    0 20px 50px rgba(0, 0, 0, 0.8),
+    /* Drop shadow - spread */
+    0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Color palette */
+:root {
+  --color-white: #ffffff;
+  --color-gold: #c9a227;
+  --color-green: #4ade80;
+  --color-green-dim: #22c55e;
+  --color-text: #e8e8e8;
+  --color-muted: #888888;
+}
+
+/* Content slide styling */
+.slide.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.slide.content .slide-section {
+  font-size: 0.75rem;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  font-weight: 400;
+}
+
+.slide.content .slide-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 35px;
+}
+
+/* Smaller title when slide has image */
+.slide.content:has(.slide-body-with-image) .slide-title {
+  font-size: 2.4rem;
+  margin-bottom: 25px;
+}
+
+.slide.content .slide-text {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: var(--color-text);
+  max-width: 90%;
+}
+
+.slide.content .slide-text p {
+  margin-bottom: 20px;
+}
+
+.slide.content .slide-text strong {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.slide.content .slide-text em {
+  color: var(--color-green);
+  font-style: italic;
+}
+
+.slide.content .slide-text .highlight {
+  color: var(--color-green);
+}
+
+/* Inquiry slide styling */
+.slide.inquiry {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  position: relative;
+}
+
+.slide.inquiry .slide-section {
+  font-size: 0.75rem;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+  font-weight: 400;
+  /* Same position as content slides - top left */
+}
+
+.slide.inquiry .slide-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 1.5rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  max-width: 80%;
+  font-style: italic;
+}
+
+.slide.inquiry .slide-text .question {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-white);
+  font-style: normal;
+  margin-top: 40px;
+  line-height: 1.4;
+}
+
+/* Navigation arrows */
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  cursor: pointer;
+  opacity: 0.4;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+  user-select: none;
+  z-index: 10;
+  padding: 15px;
+  font-weight: 400;
+}
+
+.nav-arrow:hover {
+  opacity: 0.9;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.nav-arrow.left {
+  left: -50px;
+}
+
+.nav-arrow.right {
+  right: -50px;
+}
+
+.nav-arrow.disabled {
+  opacity: 0.15;
+  cursor: default;
+}
+
+.nav-arrow.disabled:hover {
+  transform: translateY(-50%);
+  opacity: 0.15;
+}
+
+/* Slide counter */
+.slide-counter {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  color: #444;
+  letter-spacing: 2px;
+}
+
+/* Break slide styling */
+.slide.break {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.slide.break .break-icon {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  opacity: 0.8;
+}
+
+.slide.break .slide-text {
+  font-size: 2rem;
+  color: var(--color-gold);
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.slide.break .slide-subtext {
+  font-size: 1rem;
+  color: var(--color-muted);
+  margin-top: 20px;
+  font-weight: 400;
+}
+
+/* Blockquote styling for content slides */
+.slide.content blockquote {
+  border-left: 3px solid var(--color-gold);
+  padding-left: 25px;
+  margin: 25px 0;
+  font-style: italic;
+  color: var(--color-muted);
+  font-size: 1.4rem;
+}
+
+/* List styling */
+.slide.content ul, .slide.content ol {
+  margin-left: 25px;
+  margin-bottom: 20px;
+}
+
+.slide.content li {
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.slide.content li::marker {
+  color: var(--color-gold);
+}
+
+/* Table styling */
+.slide.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 1.3rem;
+}
+
+.slide.content th, .slide.content td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid #222;
+}
+
+.slide.content th {
+  color: var(--color-gold);
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Code/monospace blocks */
+.slide.content code {
+  background: #1a1a1a;
+  padding: 3px 10px;
+  border-radius: 3px;
+  color: var(--color-green);
+  font-size: 0.9em;
+}
+
+/* Emphasis colors */
+.slide .gold { color: var(--color-gold); }
+.slide .green { color: var(--color-green); }
+.slide .white { color: var(--color-white); }
+
+/* Progressive reveal */
+.revealable {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.revealable.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Takeaway footer */
+.slide-takeaway {
+  position: absolute;
+  bottom: 40px;
+  left: 70px;
+  right: 70px;
+  font-size: 1.6rem;
+  font-style: italic;
+  color: var(--color-green);
+  line-height: 1.4;
+  /* Hidden by default, revealed last */
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.slide-takeaway.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smaller takeaway when slide has image */
+.slide.content:has(.slide-body-with-image) .slide-takeaway {
+  font-size: 1.4rem;
+  bottom: 35px;
+}
+
+/* Stacked layout for slides with images (image on top, text below) */
+.slide-body-with-image {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.slide-body-with-image .slide-text {
+  width: 100%;
+  /* Reduced font sizes for image slides */
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.slide-body-with-image .slide-text p {
+  margin-bottom: 14px;
+}
+
+.slide-body-with-image .slide-text li {
+  margin-bottom: 10px;
+}
+
+.slide-body-with-image .slide-text table {
+  font-size: 1.1rem;
+}
+
+.slide-body-with-image .slide-text blockquote {
+  font-size: 1.2rem;
+}
+
+.slide-image-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-height: 40vh;
+}
+
+.slide-image {
+  max-width: 90%;
+  max-height: 40vh;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+/* Side-by-side layout (text on left, image on right) */
+.slide-body-with-image.side-by-side {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.slide-body-with-image.side-by-side .slide-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.slide-body-with-image.side-by-side .slide-image-container {
+  flex: 0 0 50%;
+  max-height: 55vh;
+}
+
+.slide-body-with-image.side-by-side .slide-image {
+  max-width: 100%;
+  max-height: 55vh;
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <!-- Title -->
+  <text x="400" y="40" font-family="monospace" font-size="22" fill="#c9a227" text-anchor="middle" font-weight="bold">Model vs Application</text>
+
+  <!-- Outer box - Application (wider) -->
+  <g transform="translate(400, 240)">
+    <rect x="-340" y="-150" width="680" height="300" rx="12" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <!-- Application label at top -->
+    <text x="0" y="-120" font-family="monospace" font-size="20" fill="#4ade80" text-anchor="middle" font-weight="bold">Application Layer</text>
+    <!-- Examples -->
+    <text x="-220" y="-85" font-family="monospace" font-size="14" fill="#888">ChatGPT</text>
+    <text x="-80" y="-85" font-family="monospace" font-size="14" fill="#888">Claude.ai</text>
+    <text x="60" y="-85" font-family="monospace" font-size="14" fill="#888">Gemini</text>
+    <text x="180" y="-85" font-family="monospace" font-size="14" fill="#888">Copilot</text>
+  </g>
+
+  <!-- Inner box - Model -->
+  <g transform="translate(400, 270)">
+    <rect x="-250" y="-80" width="500" height="160" rx="8" fill="#111" stroke="#c9a227" stroke-width="3"/>
+    <!-- Model label -->
+    <text x="0" y="-45" font-family="monospace" font-size="20" fill="#c9a227" text-anchor="middle" font-weight="bold">Model Layer</text>
+    <!-- Model names (actual model names) -->
+    <text x="-150" y="0" font-family="monospace" font-size="16" fill="#e8e8e8">GPT-4o</text>
+    <text x="0" y="0" font-family="monospace" font-size="16" fill="#e8e8e8">Sonnet</text>
+    <text x="130" y="0" font-family="monospace" font-size="16" fill="#e8e8e8">Flash</text>
+    <!-- Description -->
+    <text x="0" y="45" font-family="monospace" font-size="14" fill="#888" text-anchor="middle">The AI "brain" - trained on data</text>
+    <text x="0" y="65" font-family="monospace" font-size="14" fill="#888" text-anchor="middle">Predicts tokens, no memory, no tools</text>
+  </g>
+
+  <!-- Application features on left side (inside outer box) -->
+  <g transform="translate(90, 300)">
+    <text x="0" y="0" font-family="monospace" font-size="13" fill="#4ade80">+ Memory</text>
+    <text x="0" y="22" font-family="monospace" font-size="13" fill="#4ade80">+ UI/UX</text>
+    <text x="0" y="44" font-family="monospace" font-size="13" fill="#4ade80">+ Tools</text>
+  </g>
+
+  <!-- Application features on right side (inside outer box) -->
+  <g transform="translate(620, 300)">
+    <text x="0" y="0" font-family="monospace" font-size="13" fill="#4ade80">+ Guardrails</text>
+    <text x="0" y="22" font-family="monospace" font-size="13" fill="#4ade80">+ File upload</text>
+    <text x="0" y="44" font-family="monospace" font-size="13" fill="#4ade80">+ Web search</text>
+  </g>
+</svg>

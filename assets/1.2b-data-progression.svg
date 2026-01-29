@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350">
+  <!-- Title -->
+  <text x="450" y="40" font-family="monospace" font-size="22" fill="#c9a227" text-anchor="middle" font-weight="bold">More Data = Better Prediction</text>
+
+  <!-- 10 tosses -->
+  <g transform="translate(100, 100)">
+    <rect x="-60" y="0" width="120" height="100" rx="8" fill="#1a1a1a" stroke="#888" stroke-width="2"/>
+    <text x="0" y="35" font-family="monospace" font-size="18" fill="#e8e8e8" text-anchor="middle">10 tosses</text>
+    <text x="0" y="70" font-family="monospace" font-size="28" fill="#ff6b6b" text-anchor="middle" font-weight="bold">80%</text>
+    <text x="0" y="90" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">heads</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M 170 150 L 230 150" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow2)"/>
+
+  <!-- 100 tosses -->
+  <g transform="translate(300, 100)">
+    <rect x="-60" y="0" width="120" height="100" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <text x="0" y="35" font-family="monospace" font-size="18" fill="#e8e8e8" text-anchor="middle">100 tosses</text>
+    <text x="0" y="70" font-family="monospace" font-size="28" fill="#ffd93d" text-anchor="middle" font-weight="bold">56%</text>
+    <text x="0" y="90" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">heads</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <path d="M 370 150 L 430 150" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow2)"/>
+
+  <!-- 1000 tosses -->
+  <g transform="translate(500, 100)">
+    <rect x="-60" y="0" width="120" height="100" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <text x="0" y="35" font-family="monospace" font-size="18" fill="#e8e8e8" text-anchor="middle">1,000 tosses</text>
+    <text x="0" y="70" font-family="monospace" font-size="28" fill="#a3e635" text-anchor="middle" font-weight="bold">51%</text>
+    <text x="0" y="90" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">heads</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <path d="M 570 150 L 630 150" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow2)"/>
+
+  <!-- 10000 tosses -->
+  <g transform="translate(700, 100)">
+    <rect x="-60" y="0" width="120" height="100" rx="8" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <text x="0" y="35" font-family="monospace" font-size="18" fill="#e8e8e8" text-anchor="middle">10,000 tosses</text>
+    <text x="0" y="70" font-family="monospace" font-size="28" fill="#4ade80" text-anchor="middle" font-weight="bold">50.2%</text>
+    <text x="0" y="90" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">heads</text>
+  </g>
+
+  <!-- Convergence arrow -->
+  <path d="M 450 230 L 450 280" fill="none" stroke="#4ade80" stroke-width="4" marker-end="url(#arrow2green)"/>
+
+  <!-- True probability box -->
+  <g transform="translate(450, 310)">
+    <rect x="-200" y="-25" width="400" height="50" rx="8" fill="#1a1a1a" stroke="#4ade80" stroke-width="2"/>
+    <text x="0" y="8" font-family="monospace" font-size="20" fill="#4ade80" text-anchor="middle" font-weight="bold">Converges to 50% (true probability)</text>
+  </g>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#c9a227"/>
+    </marker>
+    <marker id="arrow2green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4ade80"/>
+    </marker>
+  </defs>
+</svg>

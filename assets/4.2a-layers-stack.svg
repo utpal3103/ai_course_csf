@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400">
+  <!-- Title -->
+  <text x="350" y="35" font-family="monospace" font-size="20" fill="#c9a227" text-anchor="middle" font-weight="bold">The AI Stack</text>
+
+  <!-- Capabilities (top) -->
+  <g transform="translate(350, 100)">
+    <rect x="-200" y="-35" width="400" height="70" rx="8" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <text x="0" y="8" font-family="monospace" font-size="22" fill="#4ade80" text-anchor="middle" font-weight="bold">Capabilities</text>
+    <!-- Examples -->
+    <text x="-140" y="-12" font-family="monospace" font-size="11" fill="#888">Code</text>
+    <text x="-70" y="-12" font-family="monospace" font-size="11" fill="#888">Write</text>
+    <text x="0" y="-12" font-family="monospace" font-size="11" fill="#888">Analyze</text>
+    <text x="70" y="-12" font-family="monospace" font-size="11" fill="#888">Create</text>
+    <text x="140" y="-12" font-family="monospace" font-size="11" fill="#888">Reason</text>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M 350 145 L 350 165" fill="none" stroke="#888" stroke-width="2"/>
+  <text x="380" y="158" font-family="monospace" font-size="11" fill="#888">enables</text>
+
+  <!-- Application (middle) -->
+  <g transform="translate(350, 210)">
+    <rect x="-180" y="-35" width="360" height="70" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="3"/>
+    <text x="0" y="8" font-family="monospace" font-size="22" fill="#c9a227" text-anchor="middle" font-weight="bold">Application</text>
+    <!-- Examples -->
+    <text x="-100" y="-12" font-family="monospace" font-size="11" fill="#888">ChatGPT</text>
+    <text x="0" y="-12" font-family="monospace" font-size="11" fill="#888">Claude.ai</text>
+    <text x="100" y="-12" font-family="monospace" font-size="11" fill="#888">Copilot</text>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M 350 255 L 350 275" fill="none" stroke="#888" stroke-width="2"/>
+  <text x="380" y="268" font-family="monospace" font-size="11" fill="#888">wraps</text>
+
+  <!-- Model (bottom) -->
+  <g transform="translate(350, 320)">
+    <rect x="-160" y="-35" width="320" height="70" rx="8" fill="#111" stroke="#888" stroke-width="3"/>
+    <text x="0" y="8" font-family="monospace" font-size="22" fill="#888" text-anchor="middle" font-weight="bold">Model</text>
+    <!-- Examples -->
+    <text x="-80" y="-12" font-family="monospace" font-size="11" fill="#555">GPT-4</text>
+    <text x="0" y="-12" font-family="monospace" font-size="11" fill="#555">Claude 3.5</text>
+    <text x="80" y="-12" font-family="monospace" font-size="11" fill="#555">Gemini</text>
+  </g>
+
+  <!-- Side annotations -->
+  <g transform="translate(580, 100)">
+    <text x="0" y="0" font-family="monospace" font-size="12" fill="#4ade80" text-anchor="start">What you</text>
+    <text x="0" y="15" font-family="monospace" font-size="12" fill="#4ade80" text-anchor="start">interact with</text>
+  </g>
+
+  <g transform="translate(580, 210)">
+    <text x="0" y="0" font-family="monospace" font-size="12" fill="#c9a227" text-anchor="start">Where you</text>
+    <text x="0" y="15" font-family="monospace" font-size="12" fill="#c9a227" text-anchor="start">prompt</text>
+  </g>
+
+  <g transform="translate(580, 320)">
+    <text x="0" y="0" font-family="monospace" font-size="12" fill="#888" text-anchor="start">The AI</text>
+    <text x="0" y="15" font-family="monospace" font-size="12" fill="#888" text-anchor="start">"brain"</text>
+  </g>
+</svg>

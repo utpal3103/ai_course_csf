@@ -1,0 +1,622 @@
+{
+  "title": "Getting More from AI: A 3-Hour Workshop",
+  "slides": [
+    {
+      "id": "title",
+      "type": "content",
+      "title": "Prompt Engineering",
+      "text": "<p style=\"text-align: center; font-size: 1.3em;\">Getting More from AI</p><p style=\"text-align: center;\"><em>A 3-Hour Workshop</em></p>"
+    },
+    {
+      "id": "1.1a",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The Question",
+      "image": "assets/1.1a-monkey-calculator-person.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>The calculator can solve this. You can solve this. The monkey cannot.</p><p><strong>Which of these are intelligent?</strong></p>"
+    },
+    {
+      "id": "1.1b",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The Reveal",
+      "image": "assets/1.1b-intelligence-reveal.svg",
+      "imageRevealOrder": 0,
+      "imagePosition": "right",
+      "text": "<p>You and the monkey are <strong>intelligent</strong>. The calculator is <em>not</em>.</p><p>Why?</p><ul><li>Calculator executes fixed instructions — no learning, no adaptation</li><li>Monkey can't compute, but it <em>learns</em>: what to eat, what to avoid</li><li>It observes, practices, recognizes patterns</li></ul>"
+    },
+    {
+      "id": "1.1c",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "How Natural Intelligence Works",
+      "image": "assets/1.1c-intelligence-cycle.svg",
+      "imageRevealOrder": 2,
+      "imagePosition": "bottom",
+      "text": "<p><strong>Intelligence</strong> = learning from experience, adapting to new situations, recognizing patterns</p><p>A child touches something hot, feels pain, learns not to touch it again.</p>"
+    },
+    {
+      "id": "1.2-inquiry",
+      "type": "inquiry",
+      "section": "Section 1: Opening",
+      "text": "<p>We said intelligence is about learning from experience and recognizing patterns.</p><p class=\"question\">How do you think a machine could learn?</p>"
+    },
+    {
+      "id": "1.2a",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The Coin Toss Setup",
+      "image": "assets/1.2a-coin-toss.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>You toss a coin 10 times.</p><p>What's the probability of the next toss being heads?</p><p><em>A machine would say: \"80% heads\" — it learns from the data it's given</em></p>"
+    },
+    {
+      "id": "1.2b",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "More Data, Better Predictions",
+      "image": "assets/1.2b-data-progression.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>With more data, the prediction gets better.</p><ul><li>Fair coin → converges to <strong>50%</strong></li><li>Biased coin → detects the bias (maybe better than you would)</li></ul><p><em>The machine doesn't \"know\" it's a coin — it just sees patterns in data.</em></p>"
+    },
+    {
+      "id": "1.2c",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "Now Apply This to Text",
+      "image": "assets/1.2c-text-prediction.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>What word comes next?</p><p>A model trained on lots of text <strong>learns to predict this</strong>.</p><p><em>Same principle: learn from data, predict what's next.</em></p>"
+    },
+    {
+      "id": "1.2d",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The LLM as a Black Box",
+      "image": "assets/1.2d-llm-blackbox.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>An LLM is a black box that predicts the next token.</p><p>It doesn't \"understand\" — it <strong>predicts based on patterns</strong>.</p><p><em>This is why how you prompt matters — you're shaping what it predicts.</em></p>"
+    },
+    {
+      "id": "1.3-inquiry",
+      "type": "inquiry",
+      "section": "Section 1: Opening",
+      "text": "<p>The model predicts one word at a time.</p><p>But when you use ChatGPT, you get polished, conversational responses.</p><p class=\"question\">What do you think is happening in between?</p>"
+    },
+        {
+      "id": "1.3b",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The Application Layer",
+      "image": "assets/1.3b-model-app-layers.svg",
+      "imageRevealOrder": 2,
+      "text": "<p>You don't talk to the model directly.</p><p>You talk to an <strong>application</strong> built on top of it.</p><p><em>Same engine can power different cars.</em></p>"
+    },
+    {
+      "id": "1.3c",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "What the Application Layer Does",
+      "text": "<p>The application layer handles:</p><ul><li>Remembering your conversation</li><li>Default instructions and behavior</li><li>Safety and moderation</li><li>The interface you see</li></ul><p><em>This is why different apps using the same model can feel different.</em></p>"
+    },
+    {
+      "id": "1.3d",
+      "type": "content",
+      "section": "Section 1: Opening",
+      "title": "The Whole Thing as a Black Box",
+      "text": "<p>From your perspective, it's one black box.</p><p>But now you know: there's a <strong>model</strong> inside, and an <strong>application</strong> wrapping it.</p><p>Understanding this helps you:</p><ul><li>Know what's possible (and what's not)</li><li>Understand why prompts work differently in different tools</li><li>Make sense of news about \"new models\" vs \"new features\"</li></ul>"
+    },
+    {
+      "id": "2.0-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You now know: AI predicts based on patterns in data.</p><p class=\"question\">If how you ask shapes what AI predicts... what makes a good ask?</p>"
+    },
+    {
+      "id": "2.1a",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Setup",
+      "text": "<p>You've just joined a new organization.</p><p>Your manager gives you your first task.</p>"
+    },
+    {
+      "id": "2.1b",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Version A",
+      "text": "<blockquote>\"Prepare a summary for the district review meeting.<br/>The meeting is Thursday. Thanks!\"</blockquote>"
+    },
+    {
+      "id": "2.1c",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Version B",
+      "text": "<blockquote>\"Can you prepare a summary for the district review meeting?<br/><br/><strong>Context:</strong> We're meeting with the District Collector and DEO to review FLN progress. They've seen the numbers but want to understand what's working and what's not.<br/><br/><strong>Task:</strong> A 1-page summary covering: (1) key wins from the last quarter, (2) 2-3 challenges we're facing, (3) our proposed next steps.<br/><br/><strong>Use:</strong> The data from last month's mentor visit tracker. Keep the tone factual but constructive.<br/><br/><strong>Timeline:</strong> Draft by Wednesday EOD so I can review before Thursday's meeting.\"</blockquote>"
+    },
+    {
+      "id": "2.1d",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Which Works Better?",
+      "text": "<p>Which version would you rather receive?</p><p><strong>What makes the difference?</strong></p>"
+    },
+    {
+      "id": "2.1e",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Thinking Model",
+      "image": "assets/2.1e-employee-equals-ai.svg",
+      "imageRevealOrder": 0,
+      "text": "<p><strong>AI is like a capable new employee.</strong></p><p>Smart, but has no context about your work.</p><p><em>What helps a new employee helps AI.</em></p>"
+    },
+    {
+      "id": "2.1f",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Prompting Parallel",
+      "text": "<p><strong>Good delegation = Good prompt</strong></p><ul><li><strong>Context</strong> — All relevant information needed</li><li><strong>Task</strong> — Clear description of what needs to be done</li><li><strong>Instructions</strong> — Explicit steps or constraints</li><li><strong>Purpose</strong> — Why this matters (helps AI make judgment calls)</li><li><strong>Format</strong> — Expected output format</li></ul>"
+    },
+    {
+      "id": "2.2a",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Your Turn",
+      "text": "<p>Think of a task you'd like AI to help with.</p><p>Write a prompt using:</p><p><strong>Context → Task → Instructions → Purpose → Format</strong></p><p><em>Take 5 minutes — use your own device, your own AI tool.</em></p>"
+    },
+    {
+      "id": "2.2b",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Fallback Example",
+      "text": "<p>Don't have a task in mind? Try this:</p><blockquote>\"A city official has asked for your input on the air pollution problem in Delhi. Take the help of an AI chat tool to prepare the document.\"</blockquote><p><em>Think: What document? What format? What context does the AI need?</em></p>"
+    },
+    {
+      "id": "2.2c",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Quick Share",
+      "text": "<p>What did you try?</p><p>Did the output improve with more structure?</p>"
+    },
+    {
+      "id": "2.2c-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You've tried: Context → Task → Instructions → Purpose → Format</p><p class=\"question\">Is there something else that could make this even better?</p>"
+    },
+    {
+      "id": "2.2d",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Introducing Role",
+      "text": "<p><strong>Role</strong> — A shortcut that activates a bundle of behaviors</p><p>Instead of explaining everything, tell the AI <em>who</em> to be.</p><ul><li>\"You are a senior data analyst.\"</li><li>\"You are a government communications specialist.\"</li></ul><p><em>Role is a shortcut — it activates patterns the LLM already \"knows.\"</em></p>"
+    },
+    {
+      "id": "2.2e",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Complete Framework",
+      "text": "<ul><li><strong>Role</strong> — Who should the AI be?</li><li><strong>Context</strong> — All relevant information</li><li><strong>Task</strong> — Clear description of what's needed</li><li><strong>Instructions</strong> — Explicit steps or constraints</li><li><strong>Purpose</strong> — Why it matters</li><li><strong>Format</strong> — Expected output</li></ul><p><em>You don't need all six every time — use what's relevant.</em></p>"
+    },
+    {
+      "id": "2.2f",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "A Well-Structured Prompt",
+      "text": "<p><strong>Role:</strong> Policy research assistant with expertise in urban environmental issues.</p><p><strong>Context:</strong> A city official in Delhi needs to understand air pollution and potential solutions.</p><p><strong>Task:</strong> Prepare a short briefing document on air pollution in Delhi.</p><p><strong>Instructions:</strong> Cover: (1) main causes, (2) health and economic impact, (3) 3-4 actionable recommendations.</p><p><strong>Purpose:</strong> Help the official speak confidently and propose concrete next steps.</p><p><strong>Format:</strong> 1-2 pages, headers and bullet points.</p>"
+    },
+    {
+      "id": "2.3-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You now have a framework for clear prompts.</p><p class=\"question\">But what if the task is too complex for a single prompt?</p><p>What would you do?</p>"
+    },
+    {
+      "id": "2.4a",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Scenario",
+      "text": "<p>Your team needs to select a venue for a two-day offsite.</p><p>You've been asked to evaluate options and make a recommendation.</p><p><em>If you had to delegate this to a new team member, how would you guide them?</em></p>"
+    },
+    {
+      "id": "2.4b",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Insight",
+      "text": "<p><strong>LLMs work best when focused on one task at a time.</strong></p><p>Don't ask for everything at once — break it into steps.</p><p><em>Just like you wouldn't dump everything on a new employee at once.</em></p>"
+    },
+    {
+      "id": "2.4b-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You have a complex task: selecting a venue for a team offsite.</p><p class=\"question\">How would you break this down into focused steps?</p>"
+    },
+    {
+      "id": "2.4c",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Chain",
+      "text": "<ol><li><strong>Define criteria</strong> — What matters for this decision?</li><li><strong>List options</strong> — What venues fit?</li><li><strong>Evaluate</strong> — How does each option score?</li><li><strong>Recommend</strong> — Which one and why?</li></ol><p><em>Each step is focused. Output of one becomes input for the next.</em></p>"
+    },
+    {
+      "id": "2.4d",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "How Chaining Works",
+      "image": "assets/2.4d-prompt-chaining.svg",
+      "imageRevealOrder": 0,
+      "text": "<p>Each output becomes context for the next prompt.</p><p><em>You're building up, step by step. You can review and adjust at each step.</em></p>"
+    },
+    {
+      "id": "2.4e",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "A Note on Prompt Structure",
+      "text": "<p>Notice: these prompts are <strong>simpler</strong>.</p><p>When the task is focused, you don't need the full framework every time.</p><p><em>The framework is a tool, not a rigid rule. Use judgment — add structure when you need clarity.</em></p>"
+    },
+    {
+      "id": "2.4f",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Example — First Prompt",
+      "text": "<blockquote>\"I'm planning a two-day team offsite for 25 people. Help me define the criteria I should use to evaluate venue options. Consider budget, logistics, and team needs.\"</blockquote><p><em>This is focused — just criteria, nothing else.</em></p>"
+    },
+    {
+      "id": "2.4g",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Example — Second Prompt",
+      "text": "<blockquote>\"Based on these criteria: [paste criteria from previous output]<br/><br/>List 5 possible venue options near Delhi that could work. For each, note key details relevant to the criteria.\"</blockquote><p><em>See how the previous output becomes context? Each prompt has one job.</em></p>"
+    },
+    {
+      "id": "2.4h",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Takeaway",
+      "text": "<p><strong>Complex task? Break it into focused steps.</strong></p><p>Output of one prompt → Context for the next.</p><p><em>Practical tip: if AI output is shallow, you probably asked for too much at once.</em></p>"
+    },
+    {
+      "id": "2.6a",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "The Transition",
+      "text": "<p>Mode 1 assumed you knew what needed to be done.</p><p>For example:</p><ol><li><strong>Define criteria</strong> — What matters for this decision?</li><li><strong>List options</strong> — What venues fit?</li><li><strong>Evaluate</strong> — How does each option score?</li><li><strong>Recommend</strong> — Which one and why?</li></ol><p><strong>But what if you don't?</strong></p><p><em>You're not sure WHAT to do, or WHY it matters, or HOW to approach it.</em></p>"
+    },
+    {
+      "id": "2.6b",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Mode 2: Thinking Partner",
+      "text": "<p>When you need to figure out the <strong>what</strong>, <strong>why</strong>, or <strong>how</strong>.</p><p>We'll cover:</p><ol><li>How to get started</li><li>Tips for a purposeful conversation</li><li>How to end with something concrete</li></ol><p><strong>Key principle:</strong> <em>This conversation cannot be casual. It has to be intentional.</em></p>"
+    },
+    {
+      "id": "2.6b-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You're starting a thinking partner conversation. You're not sure what you need yet.</p><p class=\"question\">What's the first thing you should share with the LLM?</p>"
+    },
+    {
+      "id": "2.6c",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Building the Initial Context",
+      "text": "<p><strong>How to get started: The Snippet Method</strong></p><ol><li>Share your thoughts in snippets — don't worry about structure</li><li>Tell the LLM: \"Don't respond yet — just receive this\"</li><li>Keep sharing until you've dumped everything relevant</li><li>Say \"I'm done\" — ask LLM to organize what you've shared</li><li>This becomes your <strong>Initial Context</strong> document</li></ol><p><em>You don't have to structure your thoughts perfectly. Let the LLM help you organize.</em></p>"
+    },
+    {
+      "id": "2.6d",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Be Explicit About Your Uncertainty",
+      "text": "<p><strong>The What/Why/How Check</strong></p><p>Be specific about what you DON'T have clarity on:</p><ul><li>Do you know <strong>WHAT</strong> you want? (the outcome)</li><li>Do you know <strong>WHY</strong> it matters? (the purpose)</li><li>Do you know <strong>HOW</strong> to do it? (the approach)</li></ul><p>State this explicitly:</p><p><em>\"I know WHAT I want and WHY, but I don't know HOW to approach it.\"</em></p>"
+    },
+    {
+      "id": "2.6d-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You've started the conversation. It's going somewhere.</p><p class=\"question\">How do you keep it productive? How do you avoid meandering?</p>"
+    },
+    {
+      "id": "2.6e",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Tips for During the Conversation",
+      "text": "<p><strong>Making the conversation productive</strong></p><p><strong>1. Be intentional about who's driving</strong></p><ul><li>You drive: when you have a specific angle to probe</li><li>LLM drives: when you want it to ask you questions</li></ul><p><strong>2. Check your understanding</strong></p><ul><li>\"So you're saying X — is that right?\"</li></ul><p><strong>3. Adjust persona as needed</strong></p><ul><li>\"Now critique this as a skeptic\"</li><li>\"Think like a finance person\"</li></ul>"
+    },
+    {
+      "id": "2.6e-inquiry",
+      "type": "inquiry",
+      "section": "Section 2: Prompting",
+      "text": "<p>You've been exploring, learning, clarifying.</p><p class=\"question\">How do you know when you're done? What should you have at the end?</p>"
+    },
+    {
+      "id": "2.6f",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "How to End",
+      "image": "assets/2.6f-mode2-to-mode1.svg",
+      "imageRevealOrder": 0,
+      "text": "<p><strong>The goal:</strong> Build the prompt you couldn't write before.</p><p>Through conversation, you've built clarity → Now write a <strong>Mode 1 prompt</strong>.</p><p><em>\"Based on our discussion, help me write a structured prompt for this task.\"</em></p>"
+    },
+    {
+      "id": "2.6g",
+      "type": "content",
+      "section": "Section 2: Prompting",
+      "title": "Your Turn — Brief Taste",
+      "text": "<p>Try the snippet method (2-3 minutes):</p><p><strong>Scenario:</strong> You have a dataset you need to analyze, but you're not sure how to approach it. You're relatively new to data analytics.</p><ol><li>Open your AI tool</li><li>Start dumping your thoughts — don't structure, just share</li><li>Tell the LLM to just receive, not respond yet</li><li>When done, ask it to organize what you've shared</li></ol><p><em>We'll work with this scenario more in the next section.</em></p>"
+    },
+    {
+      "id": "3.1a",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Transition from Mode 2",
+      "text": "<p>Remember this scenario?</p><blockquote>\"You have a dataset you need to analyze, but you're not sure how to approach it.\"</blockquote><p><strong>Let's work through it.</strong></p>"
+    },
+    {
+      "id": "3.1b",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Challenge",
+      "image": "assets/3.1b-data-constraint.svg",
+      "imageRevealOrder": 1,
+      "text": "<p><strong>The challenge:</strong></p><ul><li>You have data you need to analyze</li><li>You want AI's help to figure out the approach</li><li>But you can't share the actual data (too large, or company policy)</li></ul><p>How do you get AI's help without sharing the data?</p>"
+    },
+    {
+      "id": "3.1b-inquiry",
+      "type": "inquiry",
+      "section": "Section 3: Application",
+      "text": "<p>You have data. You want AI's help analyzing it.</p><p>But you can't share the actual data.</p><p class=\"question\">How do you get AI's help without sharing the data?</p>"
+    },
+    {
+      "id": "3.1c",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Solution",
+      "text": "<p><strong>Share the structure, not the data.</strong></p><p>AI doesn't need your actual data to help you think through the analysis.</p><p>It needs to understand:</p><ul><li>What columns you have</li><li>What each row represents (granularity)</li><li>How tables relate to each other</li><li>What you're trying to understand</li></ul>"
+    },
+    {
+      "id": "3.1c-inquiry",
+      "type": "inquiry",
+      "section": "Section 3: Application",
+      "text": "<p>If you're sharing the structure, not the data...</p><p class=\"question\">What does AI actually need to know about your data to help you?</p>"
+    },
+    {
+      "id": "3.1d",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Context File",
+      "text": "<p><strong>Build a Context File</strong></p><p>A document describing your data structure:</p><ol><li><strong>Tables & Columns</strong> — What data do you have?</li><li><strong>Granularity</strong> — What does each row represent?</li><li><strong>Sample rows</strong> — 2-3 anonymized examples</li><li><strong>Relationships</strong> — How do tables connect?</li><li><strong>Your questions</strong> — What are you trying to understand?</li><li><strong>Your constraints</strong> — Tools you have, skill level, timeline</li></ol>"
+    },
+    {
+      "id": "3.1e",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Example Context File",
+      "text": "<p><strong>Example: School Visit Analysis</strong></p><p><strong>Table 1: School Visits</strong> (~2,500 rows)</p><ul><li>One row per visit</li><li>Columns: district, block, school_id, visit_date, mentor_name, observation_score, remarks</li></ul><p><strong>Table 2: Schools</strong> (~800 rows)</p><ul><li>One row per school</li><li>Columns: school_id, school_name, district, school_type, total_students</li></ul><p><strong>Relationship:</strong> school_id links the tables</p>"
+    },
+    {
+      "id": "3.1f",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Conversation Workflow",
+      "image": "assets/3.1f-iterative-loop.svg",
+      "imageRevealOrder": 0,
+      "text": "<ol><li><strong>Share</strong> your Context File with AI</li><li><strong>Explore</strong> — What insights are possible?</li><li><strong>Document</strong> — Capture steps in a Process File</li><li><strong>Execute</strong> — Run analysis locally</li><li><strong>Return</strong> — Come back with results</li><li><strong>Refine</strong> — Adjust the approach</li></ol><p><em>Repeat until you have what you need.</em></p>"
+    },
+    {
+      "id": "3.1f-inquiry",
+      "type": "inquiry",
+      "section": "Section 3: Application",
+      "text": "<p>As you figure out the approach through conversation...</p><p class=\"question\">How do you make sure you can repeat this next time?</p>"
+    },
+    {
+      "id": "3.1g",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Process File",
+      "text": "<p><strong>Build a Process File</strong></p><p>As the conversation evolves, document:</p><ul><li><strong>Analysis steps</strong> — What to do, in what order</li><li><strong>Formulas / instructions</strong> — Specific techniques AI suggested</li><li><strong>Open questions</strong> — Things still to figure out</li><li><strong>What you learned</strong> — Insights from the conversation</li></ul><p><em>This becomes your guide for execution — and your template for next time.</em></p>"
+    },
+    {
+      "id": "3.1h",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Two Files",
+      "image": "assets/3.1h-two-files-to-prompt.svg",
+      "imageRevealOrder": 1,
+      "imagePosition": "right",
+      "text": "<p><strong>What you end up with:</strong></p><table><tr><th>Context File</th><th>Process File</th></tr><tr><td>What the data looks like</td><td>How to analyze it</td></tr><tr><td>Reusable for similar data</td><td>Reusable for similar analyses</td></tr></table><p>Together, these become your <strong>Mode 1 prompt</strong> for future use.</p>"
+    },
+    {
+      "id": "break",
+      "type": "break",
+      "text": "BREAK",
+      "subtext": "5-10 minutes"
+    },
+    {
+      "id": "3.1i",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Your Turn — Practice",
+      "text": "<p><strong>Try it (10-15 minutes):</strong></p><p><strong>Option 1:</strong> Use your own data</p><ul><li>Think of a dataset you work with</li><li>Build a Context File (use the template)</li><li>Start a conversation with AI about how to analyze it</li></ul><p><strong>Option 2:</strong> Use the sample</p><ul><li>Use the School Visit data structure provided</li><li>Ask AI: \"How would I identify schools that are improving vs declining?\"</li></ul>"
+    },
+    {
+      "id": "3.2a",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Document Workflow",
+      "text": "<p><strong>For document creation:</strong></p><ul><li>AI for first draft → Human for final judgment</li><li>Draft in AI → Export to Google Docs/Word for formatting</li><li>AI is weak at visual layout — if layout matters, ask for HTML code</li></ul><p><em>The same principle applies: AI helps you think, you make the final call.</em></p>"
+    },
+    {
+      "id": "3.2b",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Working with AI Limitations",
+      "text": "<p><strong>Two things to know:</strong></p><p><strong>1. Hallucination</strong></p><ul><li>AI can confidently state things that are wrong</li><li>Especially: numbers, dates, sources, quotes</li><li>Always verify facts that matter</li></ul><p><strong>2. Non-determinism</strong></p><ul><li>Same prompt can give different results each time</li><li>If you need consistency, be more specific in your prompt</li></ul>"
+    },
+    {
+      "id": "3.2c",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "Safe Usage at Work",
+      "text": "<p><strong>Quick checklist:</strong></p><ul><li>Know your organization's policy on AI tools</li><li>Don't share: PII, confidential data, sensitive documents</li><li>When in doubt: abstract, anonymize, or use structure only</li><li>AI for approach and structure; you handle sensitive content</li></ul><p><em>The Context File approach we just learned — that's a safe pattern.</em></p>"
+    },
+    {
+      "id": "3.2-inquiry",
+      "type": "inquiry",
+      "section": "Section 3: Application",
+      "text": "<p>You just learned a technique: share structure, not data.</p><p class=\"question\">Could you have figured this out without this workshop?</p>"
+    },
+    {
+      "id": "3.3a",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Meta-Lesson",
+      "text": "<p><strong>Here's the thing:</strong></p><p>You didn't need this workshop to learn the \"Context File\" approach.</p><p>If you had started a Mode 2 conversation with:</p><blockquote>\"I have data to analyze. I know what I want and why, but I don't know how. My constraint: I can't share the actual data.\"</blockquote><p>...the AI would likely have suggested this approach itself.</p>"
+    },
+    {
+      "id": "3.3b",
+      "type": "content",
+      "section": "Section 3: Application",
+      "title": "The Real Skill",
+      "image": "assets/3.3b-mode2-generates-techniques.svg",
+      "imageRevealOrder": 2,
+      "text": "<p><strong>The real skill isn't memorizing techniques.</strong></p><p>It's knowing how to have a good Thinking Partner conversation.</p><p><strong>The process generates the techniques.</strong></p>"
+    },
+    {
+      "id": "4.1a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "The AI Landscape",
+      "text": "<p><strong>The AI Landscape</strong></p><p>Simple mental models — not technical depth.</p><p>Goal: Make sense of new tools and developments.</p><p><em>If you're technically inclined and want to go deeper, explore on your own. Here, we're building intuition.</em></p>"
+    },
+    {
+      "id": "4.2a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Building on What We Know",
+      "image": "assets/4.2a-layers-stack.svg",
+      "imageRevealOrder": 1,
+      "text": "<p><strong>Remember from Section 1:</strong></p><ul><li><strong>Model</strong> — The engine (GPT-4, Claude, Gemini)</li><li><strong>Application</strong> — The interface (ChatGPT, Claude.ai, Perplexity)</li></ul><p>Let's add one more layer:</p><ul><li><strong>Capabilities</strong> — What the app can do beyond just chat</li></ul>"
+    },
+    {
+      "id": "4.2a-inquiry",
+      "type": "inquiry",
+      "section": "Section 4: Closing",
+      "text": "<p>ChatGPT, Claude, Perplexity — they might use similar models.</p><p class=\"question\">Why do they feel different? What makes one better for certain tasks?</p>"
+    },
+    {
+      "id": "4.2b",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Capabilities",
+      "text": "<p><strong>Capabilities — What the app can do:</strong></p><ul><li><strong>Search</strong> — Look things up on the internet</li><li><strong>Files</strong> — Read documents you upload</li><li><strong>Code execution</strong> — Run code, analyze data</li><li><strong>Image generation</strong> — Create images</li><li><strong>Tools</strong> — Connect to other services</li></ul><p><em>Same model underneath — different capabilities on top.</em></p>"
+    },
+    {
+      "id": "4.2c",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Why This Matters",
+      "text": "<p><strong>When you see AI news:</strong></p><ul><li>\"GPT-5 released\" → New model (engine upgrade)</li><li>\"ChatGPT can now browse the web\" → New capability (feature upgrade)</li><li>\"Claude 3 beats GPT-4 on benchmarks\" → Model comparison</li><li>\"Perplexity adds file upload\" → Capability added to an app</li></ul><p><em>Knowing the layers helps you understand what's actually changing.</em></p>"
+    },
+    {
+      "id": "4.2-inquiry",
+      "type": "inquiry",
+      "section": "Section 4: Closing",
+      "text": "<p>So far, AI responds to what you ask.</p><p class=\"question\">What if AI could do more than respond — what if it could act?</p><p>What would that look like?</p>"
+    },
+    {
+      "id": "4.3a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "The Next Layer: Agents",
+      "image": "assets/4.3a-agent-layer.svg",
+      "imageRevealOrder": 0,
+      "text": "<p><strong>One more layer: Agents</strong></p><p>An agent is like giving a capable employee not just a task, but a <strong>goal</strong> and <strong>permission to figure out the steps</strong>.</p><ul><li><strong>Prompt:</strong> \"Write a summary of this document\"</li><li><strong>Agent:</strong> \"Research competitors and prepare a report\"</li></ul><p><em>The agent decides what to search, what to read, how to structure — and does it.</em></p>"
+    },
+    {
+      "id": "4.3b",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "What Makes an Agent",
+      "image": "assets/4.3b-agent-ingredients.svg",
+      "imageRevealOrder": 2,
+      "imagePosition": "bottom",
+      "text": "<p><strong>Key ingredients of an agent:</strong></p><p><em>The better the reasoning, the better the agent.</em></p>"
+    },
+    {
+      "id": "4.3c",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Connecting to Your Experience",
+      "text": "<p><strong>Remember the data analysis workflow?</strong></p><table><tr><th>What you did (manually)</th><th>What an agent would do</th></tr><tr><td>Built a Context File</td><td>Reads the data (or asks you)</td></tr><tr><td>Had a conversation</td><td>Decides what analysis to run</td></tr><tr><td>Documented Process File</td><td>Plans the steps</td></tr><tr><td>Executed locally</td><td>Runs the analysis</td></tr><tr><td>Came back with questions</td><td>Presents findings, asks for feedback</td></tr></table>"
+    },
+    {
+      "id": "4.3d",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Quick Reflection",
+      "text": "<p><strong>Quick thought:</strong></p><p>If AI could take actions on its own, what would you want it to do for you?</p><p><em>(Think about repetitive work, multi-step tasks, things that take coordination)</em></p>"
+    },
+    {
+      "id": "4.4a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Types of Models",
+      "text": "<p><strong>Types of models you'll encounter:</strong></p><table><tr><th>Type</th><th>What it does</th></tr><tr><td><strong>Text (LLM)</strong></td><td>Generates and understands text</td></tr><tr><td><strong>Image</strong></td><td>Generates images from text</td></tr><tr><td><strong>Audio/Voice</strong></td><td>Speech-to-text, text-to-speech</td></tr><tr><td><strong>Video</strong></td><td>Generates video from text</td></tr><tr><td><strong>Multimodal</strong></td><td>Handles multiple types</td></tr></table><p><em>Today we focused on text. The prompting principles transfer.</em></p>"
+    },
+    {
+      "id": "4.5a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Trends to Watch",
+      "text": "<p><strong>What's happening in AI (2024-2025):</strong></p><ol><li><strong>Better reasoning</strong> — Models that think through problems step-by-step</li><li><strong>Multimodal</strong> — Single models that handle text, image, audio, video</li><li><strong>Agents</strong> — Systems that plan and take actions autonomously</li><li><strong>Longer context</strong> — Models that can work with much larger documents</li></ol><p><em>The skills you learned today will remain relevant as these evolve.</em></p>"
+    },
+    {
+      "id": "4.6a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Questions to Ask",
+      "text": "<p><strong>When you see a new AI tool, ask:</strong></p><ol><li>What <strong>model</strong> is underneath?</li><li>What does the <strong>application layer</strong> add?</li><li>What <strong>capabilities</strong> does it have?</li><li>Is it an <strong>agent</strong>? (Can it plan and act autonomously?)</li><li>What are its <strong>limits</strong>?</li></ol><p><em>This helps you decide: Is this useful for MY work?</em></p>"
+    },
+    {
+      "id": "4.7a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "What You Learned Today",
+      "text": "<p><strong>Today's journey:</strong></p><ol><li><strong>What AI is</strong> — Models that predict, apps that wrap them</li><li><strong>Mode 1: Intern</strong> — Structured prompts for clear tasks</li><li><strong>Mode 2: Thinking Partner</strong> — Intentional conversations for exploration</li><li><strong>Application</strong> — Context Files, Process Files, repeatable workflows</li><li><strong>The Landscape</strong> — Layers, capabilities, agents</li></ol><p><em>The process is more valuable than any specific technique.</em></p>"
+    },
+    {
+      "id": "4.7a-inquiry",
+      "type": "inquiry",
+      "section": "Section 4: Closing",
+      "text": "<p>Tools will change. Models will improve. New apps will appear.</p><p class=\"question\">What's the one skill from today that will remain valuable?</p>"
+    },
+    {
+      "id": "4.7b",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "The Real Takeaway",
+      "text": "<p><strong>The real skill:</strong></p><p>Knowing how to have a good conversation with AI.</p><p>Mode 2 generates techniques.</p><p>The prompting skills transfer across tools.</p><p>As AI evolves, you'll evolve with it.</p><p><strong>You're not learning a tool. You're learning a way of working.</strong></p>"
+    },
+    {
+      "id": "4.7c",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Resources & Next Steps",
+      "text": "<p><strong>What you're taking with you:</strong></p><ul><li>Context File template</li><li>Process File template</li><li>Sample data structure (School Visits)</li><li>The prompting framework (Role/Context/Task/Instructions/Purpose/Format)</li></ul><p><strong>Next step:</strong> Try Mode 2 on a real problem this week.</p><p>Start with: <em>\"I know [what/why], but I don't know [how]. Help me figure it out.\"</em></p>"
+    },
+    {
+      "id": "4.8a",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "The Skills That Matter",
+      "text": "<p><strong>Working with AI tests and strengthens three core skills:</strong></p><ul><li><strong>Critical Thinking</strong> — Asking the right questions, driving the conversation, evaluating AI responses with healthy skepticism</li><li><strong>Problem Decomposition</strong> — Breaking complex problems into smaller, focused steps. Knowing when to chain prompts vs when to explore.</li><li><strong>Communication</strong> — Expressing your needs clearly, reading and interpreting responses, adjusting based on what you receive</li></ul><p><em>These aren't AI skills — they're human skills that AI amplifies.</em></p>"
+    },
+    {
+      "id": "qa",
+      "type": "content",
+      "section": "Section 4: Closing",
+      "title": "Questions & Answers",
+      "text": "<p style=\"text-align: center; font-size: 1.5em;\"><strong>What questions do you have?</strong></p>"
+    }
+  ]
+}

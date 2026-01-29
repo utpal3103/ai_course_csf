@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- New Employee icon -->
+  <g transform="translate(200, 140)">
+    <!-- Person silhouette -->
+    <circle cx="0" cy="-30" r="45" fill="#c9a227"/>
+    <!-- Head -->
+    <circle cx="0" cy="-55" r="30" fill="#D2B48C"/>
+    <!-- Eyes -->
+    <circle cx="-10" cy="-60" r="4" fill="#333"/>
+    <circle cx="10" cy="-60" r="4" fill="#333"/>
+    <!-- Smile -->
+    <path d="M -10 -45 Q 0 -38 10 -45" stroke="#333" stroke-width="2" fill="none"/>
+    <!-- Badge/tie -->
+    <rect x="-8" y="0" width="16" height="25" rx="2" fill="#4ade80"/>
+    <text x="0" y="18" font-family="monospace" font-size="10" fill="#111" text-anchor="middle" font-weight="bold">NEW</text>
+
+    <!-- Label -->
+    <text x="0" y="80" font-family="monospace" font-size="20" fill="#c9a227" text-anchor="middle" font-weight="bold">New Employee</text>
+
+    <!-- Attributes -->
+    <text x="0" y="110" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Eager but needs guidance</text>
+    <text x="0" y="130" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Doesn't know your context</text>
+    <text x="0" y="150" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Can learn quickly</text>
+  </g>
+
+  <!-- Equals sign -->
+  <g transform="translate(400, 120)">
+    <rect x="-40" y="-10" width="80" height="12" rx="3" fill="#4ade80"/>
+    <rect x="-40" y="10" width="80" height="12" rx="3" fill="#4ade80"/>
+  </g>
+
+  <!-- AI icon -->
+  <g transform="translate(600, 140)">
+    <!-- Robot head -->
+    <rect x="-45" y="-85" width="90" height="80" rx="10" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <!-- Eyes -->
+    <circle cx="-18" cy="-55" r="12" fill="#111" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="18" cy="-55" r="12" fill="#111" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="-18" cy="-55" r="5" fill="#4ade80"/>
+    <circle cx="18" cy="-55" r="5" fill="#4ade80"/>
+    <!-- Mouth -->
+    <rect x="-25" y="-30" width="50" height="8" rx="2" fill="#4ade80"/>
+    <!-- Antenna -->
+    <line x1="0" y1="-85" x2="0" y2="-105" stroke="#4ade80" stroke-width="3"/>
+    <circle cx="0" cy="-110" r="8" fill="#4ade80"/>
+    <!-- Body hint -->
+    <rect x="-35" y="5" width="70" height="40" rx="6" fill="#1a1a1a" stroke="#4ade80" stroke-width="2"/>
+
+    <!-- Label -->
+    <text x="0" y="80" font-family="monospace" font-size="20" fill="#4ade80" text-anchor="middle" font-weight="bold">AI Assistant</text>
+
+    <!-- Attributes -->
+    <text x="0" y="110" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Capable but needs direction</text>
+    <text x="0" y="130" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Doesn't know your context</text>
+    <text x="0" y="150" font-family="monospace" font-size="12" fill="#888" text-anchor="middle">• Can work very fast</text>
+  </g>
+
+  <!-- Bottom insight (moved lower with more space) -->
+  <text x="400" y="370" font-family="monospace" font-size="18" fill="#c9a227" text-anchor="middle" font-style="italic">Treat AI like onboarding a smart new hire</text>
+</svg>

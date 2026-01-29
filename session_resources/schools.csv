@@ -1,0 +1,16 @@
+school_id,school_name,district,block,school_type,total_students,total_teachers,has_electricity,has_library
+SCH_001,GPS Sanganer,Jaipur,Sanganer,Primary,180,5,Yes,Yes
+SCH_002,GPS Amber,Jaipur,Amber,Primary,145,4,Yes,No
+SCH_003,GPS Chaksu,Jaipur,Chaksu,Upper Primary,220,6,Yes,Yes
+SCH_004,GPS Kanota,Jaipur,Sanganer,Primary,95,3,Yes,No
+SCH_005,GPS Bagru,Jaipur,Amber,Primary,160,4,Yes,Yes
+SCH_006,GPS Girwa,Udaipur,Girwa,Primary,120,4,Yes,No
+SCH_007,GPS Mavli,Udaipur,Mavli,Upper Primary,195,5,Yes,Yes
+SCH_008,GPS Vallabhnagar,Udaipur,Vallabhnagar,Primary,85,3,No,No
+SCH_009,GPS Bhinder,Udaipur,Girwa,Primary,110,3,Yes,No
+SCH_010,GPS Salumber,Udaipur,Mavli,Secondary,280,8,Yes,Yes
+SCH_011,GPS Mandore,Jodhpur,Mandore,Upper Primary,250,7,Yes,Yes
+SCH_012,GPS Bilara,Jodhpur,Bilara,Primary,130,4,Yes,No
+SCH_013,GPS Luni,Jodhpur,Luni,Primary,105,3,No,No
+SCH_014,GPS Osian,Jodhpur,Mandore,Primary,140,4,Yes,Yes
+SCH_015,GPS Phalodi,Jodhpur,Bilara,Upper Primary,175,5,Yes,No

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Title -->
+  <text x="400" y="40" font-family="monospace" font-size="24" fill="#c9a227" text-anchor="middle" font-weight="bold">The Intelligence Cycle</text>
+
+  <!-- Observation (top) -->
+  <g transform="translate(400, 100)">
+    <rect x="-80" y="-30" width="160" height="60" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <!-- Eye icon - positioned above box -->
+    <g transform="translate(0, -55)">
+      <ellipse cx="0" cy="0" rx="15" ry="10" fill="none" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#4ade80"/>
+    </g>
+    <text x="0" y="8" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Observation</text>
+  </g>
+
+  <!-- Arrow: Observation to Experience -->
+  <path d="M 480 130 Q 550 160 550 200" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Experience (right) -->
+  <g transform="translate(550, 260)">
+    <rect x="-80" y="-30" width="160" height="60" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <!-- Brain icon - positioned to right of box -->
+    <g transform="translate(100, 0)">
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#4ade80" stroke-width="2"/>
+      <path d="M -8 -4 Q 0 -10 8 -4" fill="none" stroke="#4ade80" stroke-width="2"/>
+      <path d="M -8 4 Q 0 -2 8 4" fill="none" stroke="#4ade80" stroke-width="2"/>
+    </g>
+    <text x="0" y="8" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Experience</text>
+  </g>
+
+  <!-- Arrow: Experience to Pattern -->
+  <path d="M 550 320 Q 550 360 480 380" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Pattern (bottom) -->
+  <g transform="translate(400, 380)">
+    <rect x="-80" y="-30" width="160" height="60" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <!-- Grid icon - positioned below box -->
+    <g transform="translate(0, 55)">
+      <rect x="-12" y="-10" width="10" height="10" fill="#4ade80"/>
+      <rect x="2" y="-10" width="10" height="10" fill="#4ade80" opacity="0.6"/>
+      <rect x="-12" y="2" width="10" height="10" fill="#4ade80" opacity="0.6"/>
+      <rect x="2" y="2" width="10" height="10" fill="#4ade80"/>
+    </g>
+    <text x="0" y="8" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Pattern</text>
+  </g>
+
+  <!-- Arrow: Pattern to Adaptation -->
+  <path d="M 320 380 Q 250 360 250 320" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Adaptation (left) -->
+  <g transform="translate(250, 260)">
+    <rect x="-80" y="-30" width="160" height="60" rx="8" fill="#1a1a1a" stroke="#c9a227" stroke-width="2"/>
+    <!-- Gear icon - positioned to left of box -->
+    <g transform="translate(-100, 0)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#4ade80" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#4ade80"/>
+      <line x1="0" y1="-16" x2="0" y2="-12" stroke="#4ade80" stroke-width="2"/>
+      <line x1="0" y1="12" x2="0" y2="16" stroke="#4ade80" stroke-width="2"/>
+      <line x1="-16" y1="0" x2="-12" y2="0" stroke="#4ade80" stroke-width="2"/>
+      <line x1="12" y1="0" x2="16" y2="0" stroke="#4ade80" stroke-width="2"/>
+    </g>
+    <text x="0" y="8" font-family="monospace" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Adaptation</text>
+  </g>
+
+  <!-- Arrow: Adaptation to Observation -->
+  <path d="M 250 200 Q 250 160 320 130" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- Center label -->
+  <text x="400" y="245" font-family="monospace" font-size="16" fill="#4ade80" text-anchor="middle" font-style="italic">Learning</text>
+  <text x="400" y="265" font-family="monospace" font-size="16" fill="#4ade80" text-anchor="middle" font-style="italic">Loop</text>
+
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#c9a227"/>
+    </marker>
+  </defs>
+</svg>

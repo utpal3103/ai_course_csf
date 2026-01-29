@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250">
+  <!-- Mode 2 (left) -->
+  <g transform="translate(120, 120)">
+    <rect x="-80" y="-50" width="160" height="100" rx="10" fill="#1a1a1a" stroke="#c9a227" stroke-width="3"/>
+    <text x="0" y="-15" font-family="monospace" font-size="22" fill="#c9a227" text-anchor="middle" font-weight="bold">Mode 2</text>
+    <text x="0" y="15" font-family="monospace" font-size="16" fill="#888" text-anchor="middle">Explore</text>
+    <!-- Question bubbles -->
+    <text x="-50" y="40" font-family="monospace" font-size="14" fill="#888">?</text>
+    <text x="0" y="40" font-family="monospace" font-size="14" fill="#888">?</text>
+    <text x="50" y="40" font-family="monospace" font-size="14" fill="#888">?</text>
+  </g>
+
+  <!-- Arrow to Techniques -->
+  <path d="M 210 120 L 280 120" fill="none" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow6)"/>
+
+  <!-- Surfaces Techniques (middle) -->
+  <g transform="translate(400, 120)">
+    <rect x="-100" y="-70" width="200" height="140" rx="10" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <text x="0" y="-40" font-family="monospace" font-size="16" fill="#4ade80" text-anchor="middle" font-weight="bold">Surfaces</text>
+    <text x="0" y="-18" font-family="monospace" font-size="16" fill="#4ade80" text-anchor="middle" font-weight="bold">Techniques</text>
+
+    <!-- Technique items -->
+    <g transform="translate(0, 15)">
+      <rect x="-80" y="0" width="160" height="22" rx="4" fill="#111" stroke="#888" stroke-width="1"/>
+      <text x="0" y="15" font-family="monospace" font-size="11" fill="#e8e8e8" text-anchor="middle">Approach A</text>
+    </g>
+    <g transform="translate(0, 42)">
+      <rect x="-80" y="0" width="160" height="22" rx="4" fill="#111" stroke="#888" stroke-width="1"/>
+      <text x="0" y="15" font-family="monospace" font-size="11" fill="#e8e8e8" text-anchor="middle">Approach B</text>
+    </g>
+
+    <!-- Lightbulb icon -->
+    <circle cx="70" cy="-45" r="12" fill="none" stroke="#4ade80" stroke-width="2"/>
+    <line x1="70" y1="-33" x2="70" y2="-28" stroke="#4ade80" stroke-width="2"/>
+    <path d="M 65 -50 Q 70 -55 75 -50" fill="none" stroke="#4ade80" stroke-width="2"/>
+  </g>
+
+  <!-- Arrow to Mode 1 -->
+  <path d="M 510 120 L 580 120" fill="none" stroke="#4ade80" stroke-width="3" marker-end="url(#arrow6green)"/>
+
+  <!-- Mode 1 (right) -->
+  <g transform="translate(680, 120)">
+    <rect x="-80" y="-50" width="160" height="100" rx="10" fill="#1a1a1a" stroke="#4ade80" stroke-width="3"/>
+    <text x="0" y="-15" font-family="monospace" font-size="22" fill="#4ade80" text-anchor="middle" font-weight="bold">Mode 1</text>
+    <text x="0" y="15" font-family="monospace" font-size="16" fill="#888" text-anchor="middle">Delegate</text>
+    <!-- Checkmark -->
+    <path d="M -20 35 L -5 50 L 30 20" stroke="#4ade80" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Bottom labels -->
+  <text x="120" y="210" font-family="monospace" font-size="11" fill="#888" text-anchor="middle">"What options do I have?"</text>
+
+  <text x="400" y="210" font-family="monospace" font-size="11" fill="#888" text-anchor="middle">AI reveals methods you didn't know</text>
+
+  <text x="680" y="210" font-family="monospace" font-size="11" fill="#888" text-anchor="middle">"Now do it this way"</text>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrow6" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#c9a227"/>
+    </marker>
+    <marker id="arrow6green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4ade80"/>
+    </marker>
+  </defs>
+</svg>

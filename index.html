@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting More from AI: A 3-Hour Workshop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="slide-container">
+    <!-- Left Navigation Arrow -->
+    <div class="nav-arrow left" id="prevBtn">&lt;</div>
+
+    <!-- Slide Content (will be dynamically replaced) -->
+    <div class="slide content" id="slideContent">
+      <div class="slide-text" style="text-align: center; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+        <p>Loading presentation...</p>
+      </div>
+    </div>
+
+    <!-- Right Navigation Arrow -->
+    <div class="nav-arrow right" id="nextBtn">&gt;</div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter" id="slideCounter">...</div>
+  </div>
+
+  <script>
+    let slides = [];
+    let currentSlide = 0;
+    let currentRevealIndex = 0;
+    const slideContent = document.getElementById('slideContent');
+    const slideCounter = document.getElementById('slideCounter');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    // Fetch slides from content.json
+    fetch('content.json')
+      .then(response => response.json())
+      .then(data => {
+        slides = data.slides;
+        renderSlide(currentSlide);
+
+        // Update page title
+        if (data.title) {
+          document.title = data.title;
+        }
+      })
+      .catch(error => {
+        console.error('Error loading slides:', error);
+        slideContent.innerHTML = `
+          <div class="slide-text" style="text-align: center; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+            <p style="color: #c9a227;">Error loading presentation</p>
+            <p style="color: #888; font-size: 0.9rem; margin-top: 20px;">Check that content.json exists and is valid JSON.</p>
+          </div>
+        `;
+      });
+
+    // Process slide content: extract takeaway and mark revealable elements
+    function processSlideContent(text) {
+      const temp = document.createElement('div');
+      temp.innerHTML = text;
+
+      // Find and extract takeaway - last <p> that contains only an <em>
+      let takeaway = null;
+      const paragraphs = Array.from(temp.querySelectorAll('p'));
+      for (let i = paragraphs.length - 1; i >= 0; i--) {
+        const p = paragraphs[i];
+        // Check if this paragraph is just an <em> (takeaway pattern)
+        const em = p.querySelector('em');
+        if (em && p.textContent.trim() === em.textContent.trim()) {
+          takeaway = em.innerHTML;
+          p.remove();
+          break;
+        }
+      }
+
+      // Add revealable class to elements
+      Array.from(temp.children).forEach(child => {
+        if (child.tagName === 'UL' || child.tagName === 'OL') {
+          // For lists, make each li revealable
+          child.querySelectorAll('li').forEach(li => li.classList.add('revealable'));
+        } else if (child.tagName === 'TABLE') {
+          // For tables, make each row revealable (skip header)
+          const rows = child.querySelectorAll('tr');
+          rows.forEach((tr, idx) => {
+            if (idx > 0) tr.classList.add('revealable'); // skip header row
+          });
+        } else {
+          child.classList.add('revealable');
+        }
+      });
+
+      return {
+        body: temp.innerHTML,
+        takeaway: takeaway
+      };
+    }
+
+    function renderSlide(index) {
+      if (slides.length === 0) return;
+
+      const slide = slides[index];
+      slideContent.className = `slide ${slide.type}`;
+
+      // Reset reveal index
+      currentRevealIndex = 0;
+
+      if (slide.type === 'content') {
+        const processed = processSlideContent(slide.text || '');
+
+        let takeawayHtml = '';
+        if (processed.takeaway) {
+          takeawayHtml = `<div class="slide-takeaway">${processed.takeaway}</div>`;
+        }
+
+        // Layout when image present
+        if (slide.image) {
+          // Store imageRevealOrder as data attribute (default 0 = first)
+          const revealOrder = slide.imageRevealOrder !== undefined ? slide.imageRevealOrder : 0;
+          const imagePosition = slide.imagePosition || 'top'; // default: image on top
+
+          const imageHtml = `<div class="slide-image-container">
+                <img src="${slide.image}" alt="" class="slide-image revealable" data-reveal-order="${revealOrder}">
+              </div>`;
+          const textHtml = `<div class="slide-text">${processed.body}</div>`;
+
+          // Arrange based on imagePosition
+          let bodyContent;
+          let bodyClass = 'slide-body-with-image';
+
+          if (imagePosition === 'right') {
+            // Side-by-side: text on left, image on right
+            bodyContent = textHtml + imageHtml;
+            bodyClass = 'slide-body-with-image side-by-side';
+          } else if (imagePosition === 'bottom') {
+            bodyContent = textHtml + imageHtml;
+          } else {
+            // Default: image on top
+            bodyContent = imageHtml + textHtml;
+          }
+
+          slideContent.innerHTML = `
+            <div class="slide-section">${slide.section || ''}</div>
+            <div class="slide-title">${slide.title || ''}</div>
+            <div class="${bodyClass}">
+              ${bodyContent}
+            </div>
+            ${takeawayHtml}
+          `;
+        } else {
+          slideContent.innerHTML = `
+            <div class="slide-section">${slide.section || ''}</div>
+            <div class="slide-title">${slide.title || ''}</div>
+            <div class="slide-text">${processed.body}</div>
+            ${takeawayHtml}
+          `;
+        }
+      } else if (slide.type === 'inquiry') {
+        slideContent.innerHTML = `
+          <div class="slide-section">${slide.section || ''}</div>
+          <div class="slide-text">${slide.text || ''}</div>
+        `;
+      } else if (slide.type === 'break') {
+        slideContent.innerHTML = `
+          <div class="break-icon">&#9749;</div>
+          <div class="slide-text">${slide.text || 'BREAK'}</div>
+          <div class="slide-subtext">${slide.subtext || ''}</div>
+        `;
+      }
+
+      // Update counter
+      slideCounter.textContent = `${index + 1} / ${slides.length}`;
+
+      // Update arrow states
+      prevBtn.classList.toggle('disabled', index === 0);
+      nextBtn.classList.toggle('disabled', index === slides.length - 1);
+    }
+
+    function getRevealableElements() {
+      // Get text elements (exclude image)
+      const textElements = Array.from(document.querySelectorAll('.slide .slide-text .revealable'));
+
+      // Get image if exists
+      const image = document.querySelector('.slide .slide-image.revealable');
+
+      // Build ordered list
+      let elements = [];
+
+      if (image) {
+        const revealOrder = parseInt(image.dataset.revealOrder) || 0;
+        // Insert image at the specified position
+        for (let i = 0; i < textElements.length; i++) {
+          if (i === revealOrder) {
+            elements.push(image);
+          }
+          elements.push(textElements[i]);
+        }
+        // If revealOrder >= textElements.length, add at end
+        if (revealOrder >= textElements.length) {
+          elements.push(image);
+        }
+      } else {
+        elements = textElements;
+      }
+
+      // Add takeaway last
+      const takeaway = document.querySelector('.slide-takeaway');
+      if (takeaway) {
+        elements.push(takeaway);
+      }
+
+      return elements;
+    }
+
+    function revealNext() {
+      const elements = getRevealableElements();
+      if (currentRevealIndex < elements.length) {
+        elements[currentRevealIndex].classList.add('revealed');
+        currentRevealIndex++;
+        return true;
+      }
+      return false; // Nothing more to reveal
+    }
+
+    function revealAll() {
+      const elements = getRevealableElements();
+      elements.forEach(el => el.classList.add('revealed'));
+      currentRevealIndex = elements.length;
+    }
+
+    function hideLastRevealed() {
+      if (currentRevealIndex > 0) {
+        currentRevealIndex--;
+        const elements = getRevealableElements();
+        elements[currentRevealIndex].classList.remove('revealed');
+        return true;
+      }
+      return false;
+    }
+
+    function nextSlide() {
+      if (currentSlide < slides.length - 1) {
+        currentSlide++;
+        renderSlide(currentSlide);
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        renderSlide(currentSlide);
+        // Reveal all content on previous slide
+        revealAll();
+      }
+    }
+
+    // Go to specific slide by ID (useful for navigation)
+    function goToSlide(slideId) {
+      const index = slides.findIndex(s => s.id === slideId);
+      if (index !== -1) {
+        currentSlide = index;
+        renderSlide(currentSlide);
+      }
+    }
+
+    // Go to specific slide by index
+    function goToSlideIndex(index) {
+      if (index >= 0 && index < slides.length) {
+        currentSlide = index;
+        renderSlide(currentSlide);
+      }
+    }
+
+    // Click navigation
+    nextBtn.addEventListener('click', nextSlide);
+    prevBtn.addEventListener('click', prevSlide);
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        nextSlide();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        prevSlide();
+      } else if (e.key === 'ArrowDown' || e.key === ' ') {
+        e.preventDefault();
+        revealNext();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        hideLastRevealed();
+      } else if (e.key === 'Home') {
+        e.preventDefault();
+        goToSlideIndex(0);
+      } else if (e.key === 'End') {
+        e.preventDefault();
+        goToSlideIndex(slides.length - 1);
+      }
+    });
+
+    // Expose functions for console access (useful for presenters)
+    window.goToSlide = goToSlide;
+    window.goToSlideIndex = goToSlideIndex;
+    window.getCurrentSlide = () => slides[currentSlide];
+    window.getSlides = () => slides;
+    window.revealAll = revealAll;
+  </script>
+
+</body>
+</html>

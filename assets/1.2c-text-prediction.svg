@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Sentence -->
+  <g transform="translate(400, 60)">
+    <text x="0" y="0" font-family="monospace" font-size="32" fill="#e8e8e8" text-anchor="middle">
+      <tspan fill="#e8e8e8">The cat sat on the </tspan>
+      <tspan fill="#c9a227" font-weight="bold">____</tspan>
+    </text>
+  </g>
+
+  <!-- Probability bars container -->
+  <g transform="translate(150, 120)">
+    <!-- mat - highest probability -->
+    <g transform="translate(0, 0)">
+      <text x="0" y="25" font-family="monospace" font-size="22" fill="#e8e8e8" text-anchor="start">mat</text>
+      <rect x="100" y="5" width="350" height="30" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+      <rect x="100" y="5" width="315" height="30" rx="4" fill="#4ade80"/>
+      <text x="430" y="28" font-family="monospace" font-size="18" fill="#4ade80" text-anchor="start" font-weight="bold">90%</text>
+    </g>
+
+    <!-- roof -->
+    <g transform="translate(0, 55)">
+      <text x="0" y="25" font-family="monospace" font-size="22" fill="#e8e8e8" text-anchor="start">roof</text>
+      <rect x="100" y="5" width="350" height="30" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+      <rect x="100" y="5" width="21" height="30" rx="4" fill="#c9a227"/>
+      <text x="430" y="28" font-family="monospace" font-size="18" fill="#c9a227" text-anchor="start">6%</text>
+    </g>
+
+    <!-- floor -->
+    <g transform="translate(0, 110)">
+      <text x="0" y="25" font-family="monospace" font-size="22" fill="#e8e8e8" text-anchor="start">floor</text>
+      <rect x="100" y="5" width="350" height="30" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+      <rect x="100" y="5" width="10.5" height="30" rx="4" fill="#888"/>
+      <text x="430" y="28" font-family="monospace" font-size="18" fill="#888" text-anchor="start">3%</text>
+    </g>
+
+    <!-- dog -->
+    <g transform="translate(0, 165)">
+      <text x="0" y="25" font-family="monospace" font-size="22" fill="#e8e8e8" text-anchor="start">dog</text>
+      <rect x="100" y="5" width="350" height="30" rx="4" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+      <rect x="100" y="5" width="3.5" height="30" rx="4" fill="#555"/>
+      <text x="430" y="28" font-family="monospace" font-size="18" fill="#555" text-anchor="start">1%</text>
+    </g>
+  </g>
+
+  <!-- Explanation -->
+  <g transform="translate(400, 360)">
+    <text x="0" y="0" font-family="monospace" font-size="18" fill="#888" text-anchor="middle" font-style="italic">LLMs predict the most likely next word based on patterns in training data</text>
+  </g>
+
+  <!-- Highlight box around winner -->
+  <rect x="90" y="115" width="420" height="50" rx="6" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="8,4"/>
+</svg>

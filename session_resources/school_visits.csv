@@ -1,0 +1,139 @@
+visit_id,district,block,school_id,visit_date,mentor_name,observation_score,classroom_observed,teacher_present,remarks
+V001,Jaipur,Sanganer,SCH_001,2024-04-12,Ramesh Kumar,4,Class 3,Yes,Good classroom management
+V002,Jaipur,Sanganer,SCH_001,2024-06-18,Priya Sharma,4,Class 4,Yes,Effective use of TLM
+V003,Jaipur,Sanganer,SCH_001,2024-09-05,Ramesh Kumar,5,Class 3,Yes,Excellent improvement since last visit
+V004,Jaipur,Amber,SCH_002,2024-04-15,Priya Sharma,3,Class 2,Yes,Needs more student engagement
+V005,Jaipur,Amber,SCH_002,2024-07-22,Anil Verma,3,Class 3,No,Teacher absent - substitute teaching
+V006,Jaipur,Amber,SCH_002,2024-10-10,Priya Sharma,4,Class 2,Yes,Good progress on engagement
+V007,Jaipur,Chaksu,SCH_003,2024-05-08,Anil Verma,4,Class 6,Yes,Strong foundational skills observed
+V008,Jaipur,Chaksu,SCH_003,2024-08-14,Ramesh Kumar,5,Class 7,Yes,Outstanding classroom environment
+V009,Jaipur,Sanganer,SCH_004,2024-04-20,Priya Sharma,2,Class 1,Yes,Lacks basic TLM materials
+V010,Jaipur,Sanganer,SCH_004,2024-07-15,Ramesh Kumar,3,Class 2,Yes,Some improvement but needs support
+V011,Jaipur,Sanganer,SCH_004,2024-11-02,Priya Sharma,3,Class 1,Yes,Steady progress continues
+V012,Jaipur,Amber,SCH_005,2024-05-25,Anil Verma,4,Class 4,Yes,Well organized classroom
+V013,Jaipur,Amber,SCH_005,2024-09-18,Anil Verma,4,Class 5,Yes,Consistent quality maintained
+V014,Udaipur,Girwa,SCH_006,2024-04-18,Sunita Meena,3,Class 3,Yes,Average classroom management
+V015,Udaipur,Girwa,SCH_006,2024-07-25,Vikram Singh,4,Class 4,Yes,Improved student participation
+V016,Udaipur,Girwa,SCH_006,2024-10-30,Sunita Meena,4,Class 3,Yes,Good use of local examples
+V017,Udaipur,Mavli,SCH_007,2024-05-02,Vikram Singh,5,Class 6,Yes,Model classroom for the block
+V018,Udaipur,Mavli,SCH_007,2024-08-08,Sunita Meena,5,Class 7,Yes,Continues to excel
+V019,Udaipur,Vallabhnagar,SCH_008,2024-04-28,Vikram Singh,2,Class 2,No,Teacher absent and no electricity
+V020,Udaipur,Vallabhnagar,SCH_008,2024-08-12,Sunita Meena,2,Class 1,Yes,Infrastructure issues persist
+V021,Udaipur,Vallabhnagar,SCH_008,2024-11-15,Vikram Singh,3,Class 2,Yes,Slight improvement noted
+V022,Udaipur,Girwa,SCH_009,2024-06-05,Sunita Meena,3,Class 3,Yes,Adequate teaching methods
+V023,Udaipur,Girwa,SCH_009,2024-09-22,Vikram Singh,4,Class 4,Yes,Good progress this quarter
+V024,Udaipur,Mavli,SCH_010,2024-05-15,Vikram Singh,4,Class 8,Yes,Strong senior section
+V025,Udaipur,Mavli,SCH_010,2024-10-05,Sunita Meena,5,Class 9,Yes,Best performing school in district
+V026,Jodhpur,Mandore,SCH_011,2024-04-22,Deepak Rathore,4,Class 5,Yes,Well maintained school
+V027,Jodhpur,Mandore,SCH_011,2024-07-30,Kavita Joshi,4,Class 6,Yes,Consistent performance
+V028,Jodhpur,Mandore,SCH_011,2024-11-08,Deepak Rathore,5,Class 5,Yes,Excellent improvement trajectory
+V029,Jodhpur,Bilara,SCH_012,2024-05-10,Kavita Joshi,3,Class 3,Yes,Basic teaching happening
+V030,Jodhpur,Bilara,SCH_012,2024-08-20,Deepak Rathore,3,Class 4,No,Teacher on leave
+V031,Jodhpur,Luni,SCH_013,2024-04-30,Kavita Joshi,2,Class 2,Yes,No electricity impacting learning
+V032,Jodhpur,Luni,SCH_013,2024-08-05,Deepak Rathore,2,Class 1,Yes,Infrastructure challenges
+V033,Jodhpur,Luni,SCH_013,2024-11-20,Kavita Joshi,3,Class 2,Yes,Solar panel installed - improvement
+V034,Jodhpur,Mandore,SCH_014,2024-06-12,Deepak Rathore,4,Class 3,Yes,Good community involvement
+V035,Jodhpur,Mandore,SCH_014,2024-09-28,Kavita Joshi,4,Class 4,Yes,Library well utilized
+V036,Jodhpur,Bilara,SCH_015,2024-05-20,Kavita Joshi,3,Class 5,Yes,Needs more TLM support
+V037,Jodhpur,Bilara,SCH_015,2024-09-15,Deepak Rathore,4,Class 6,Yes,TLM materials received and used
+V038,Jodhpur,Bilara,SCH_015,2024-12-01,Kavita Joshi,4,Class 5,Yes,Sustained improvement
+V039,Jaipur,Sanganer,SCH_001,2024-04-25,Anil Verma,4,Class 5,Yes,Good learning outcomes
+V040,Jaipur,Sanganer,SCH_001,2024-07-10,Priya Sharma,4,Class 2,Yes,Consistent teaching quality
+V041,Jaipur,Sanganer,SCH_001,2024-10-18,Ramesh Kumar,5,Class 4,Yes,Best in block this quarter
+V042,Jaipur,Sanganer,SCH_001,2024-12-05,Anil Verma,5,Class 3,Yes,Year-end review excellent
+V043,Jaipur,Amber,SCH_002,2024-05-03,Ramesh Kumar,3,Class 4,Yes,Room for improvement
+V044,Jaipur,Amber,SCH_002,2024-08-28,Priya Sharma,3,Class 1,Yes,Slow but steady progress
+V045,Jaipur,Amber,SCH_002,2024-11-22,Anil Verma,4,Class 3,Yes,Noticeable improvement this visit
+V046,Jaipur,Chaksu,SCH_003,2024-04-10,Priya Sharma,4,Class 5,Yes,Strong classroom discipline
+V047,Jaipur,Chaksu,SCH_003,2024-06-25,Anil Verma,4,Class 8,Yes,Good upper primary section
+V048,Jaipur,Chaksu,SCH_003,2024-09-30,Ramesh Kumar,5,Class 6,Yes,Exemplary teaching methods
+V049,Jaipur,Chaksu,SCH_003,2024-12-10,Priya Sharma,5,Class 7,Yes,Maintains high standards
+V050,Jaipur,Sanganer,SCH_004,2024-05-18,Anil Verma,2,Class 3,Yes,Still lacking resources
+V051,Jaipur,Sanganer,SCH_004,2024-08-22,Priya Sharma,3,Class 2,No,Teacher training needed
+V052,Jaipur,Sanganer,SCH_004,2024-10-15,Ramesh Kumar,3,Class 4,Yes,Marginal improvement
+V053,Jaipur,Sanganer,SCH_004,2024-12-18,Anil Verma,3,Class 1,Yes,Needs continued support
+V054,Jaipur,Amber,SCH_005,2024-04-08,Ramesh Kumar,4,Class 3,Yes,Good start to the year
+V055,Jaipur,Amber,SCH_005,2024-06-30,Priya Sharma,4,Class 2,Yes,Maintaining standards
+V056,Jaipur,Amber,SCH_005,2024-10-25,Anil Verma,5,Class 4,Yes,Excellent progress
+V057,Jaipur,Amber,SCH_005,2024-12-12,Ramesh Kumar,5,Class 5,Yes,Top performer in Amber block
+V058,Udaipur,Girwa,SCH_006,2024-05-08,Vikram Singh,3,Class 2,Yes,Basic standards met
+V059,Udaipur,Girwa,SCH_006,2024-06-20,Sunita Meena,3,Class 1,Yes,Consistent average performance
+V060,Udaipur,Girwa,SCH_006,2024-09-05,Vikram Singh,4,Class 4,Yes,Showing improvement
+V061,Udaipur,Girwa,SCH_006,2024-11-28,Sunita Meena,4,Class 3,Yes,Good year-end performance
+V062,Udaipur,Mavli,SCH_007,2024-04-15,Sunita Meena,4,Class 5,Yes,Strong as expected
+V063,Udaipur,Mavli,SCH_007,2024-06-28,Vikram Singh,5,Class 8,Yes,Outstanding upper classes
+V064,Udaipur,Mavli,SCH_007,2024-09-18,Sunita Meena,5,Class 6,Yes,Best school in Mavli
+V065,Udaipur,Mavli,SCH_007,2024-11-30,Vikram Singh,5,Class 7,Yes,Consistently excellent
+V066,Udaipur,Vallabhnagar,SCH_008,2024-05-22,Sunita Meena,2,Class 3,No,Multiple challenges persist
+V067,Udaipur,Vallabhnagar,SCH_008,2024-07-08,Vikram Singh,2,Class 1,Yes,Infrastructure still poor
+V068,Udaipur,Vallabhnagar,SCH_008,2024-09-25,Sunita Meena,2,Class 2,Yes,Needs urgent intervention
+V069,Udaipur,Vallabhnagar,SCH_008,2024-12-08,Vikram Singh,3,Class 3,Yes,Some improvement after support
+V070,Udaipur,Girwa,SCH_009,2024-04-22,Vikram Singh,3,Class 2,Yes,Average performance
+V071,Udaipur,Girwa,SCH_009,2024-07-15,Sunita Meena,3,Class 1,Yes,Steady but unremarkable
+V072,Udaipur,Girwa,SCH_009,2024-10-08,Vikram Singh,4,Class 3,Yes,Improvement noted
+V073,Udaipur,Girwa,SCH_009,2024-12-15,Sunita Meena,4,Class 4,Yes,Good end to the year
+V074,Udaipur,Mavli,SCH_010,2024-04-05,Sunita Meena,4,Class 9,Yes,Strong secondary section
+V075,Udaipur,Mavli,SCH_010,2024-06-18,Vikram Singh,4,Class 10,Yes,Good exam preparation
+V076,Udaipur,Mavli,SCH_010,2024-08-28,Sunita Meena,5,Class 8,Yes,Excellent mid-year review
+V077,Udaipur,Mavli,SCH_010,2024-11-12,Vikram Singh,5,Class 9,Yes,Top school in district
+V078,Jodhpur,Mandore,SCH_011,2024-05-05,Kavita Joshi,4,Class 7,Yes,Strong teaching team
+V079,Jodhpur,Mandore,SCH_011,2024-06-22,Deepak Rathore,4,Class 8,Yes,Good infrastructure use
+V080,Jodhpur,Mandore,SCH_011,2024-09-10,Kavita Joshi,4,Class 5,Yes,Consistent performance
+V081,Jodhpur,Mandore,SCH_011,2024-12-02,Deepak Rathore,5,Class 6,Yes,Excellent year-end
+V082,Jodhpur,Bilara,SCH_012,2024-04-18,Deepak Rathore,3,Class 2,Yes,Basic standards
+V083,Jodhpur,Bilara,SCH_012,2024-06-30,Kavita Joshi,3,Class 1,Yes,Needs more attention
+V084,Jodhpur,Bilara,SCH_012,2024-10-05,Deepak Rathore,3,Class 3,Yes,No significant change
+V085,Jodhpur,Bilara,SCH_012,2024-12-10,Kavita Joshi,4,Class 4,Yes,Improvement in Q4
+V086,Jodhpur,Luni,SCH_013,2024-05-15,Deepak Rathore,2,Class 3,No,Teacher and power issues
+V087,Jodhpur,Luni,SCH_013,2024-07-02,Kavita Joshi,2,Class 1,Yes,Challenging environment
+V088,Jodhpur,Luni,SCH_013,2024-09-20,Deepak Rathore,2,Class 2,Yes,Support urgently needed
+V089,Jodhpur,Luni,SCH_013,2024-12-05,Kavita Joshi,3,Class 3,Yes,Solar power helping
+V090,Jodhpur,Mandore,SCH_014,2024-04-28,Kavita Joshi,4,Class 2,Yes,Good community support
+V091,Jodhpur,Mandore,SCH_014,2024-07-18,Deepak Rathore,4,Class 1,Yes,Library actively used
+V092,Jodhpur,Mandore,SCH_014,2024-10-12,Kavita Joshi,4,Class 3,Yes,Steady good performance
+V093,Jodhpur,Mandore,SCH_014,2024-12-18,Deepak Rathore,5,Class 4,Yes,Strong finish to year
+V094,Jodhpur,Bilara,SCH_015,2024-04-12,Deepak Rathore,3,Class 7,Yes,Adequate teaching
+V095,Jodhpur,Bilara,SCH_015,2024-06-25,Kavita Joshi,3,Class 8,Yes,Upper primary needs focus
+V096,Jodhpur,Bilara,SCH_015,2024-10-28,Deepak Rathore,4,Class 5,Yes,Good improvement
+V097,Jodhpur,Bilara,SCH_015,2024-12-15,Kavita Joshi,4,Class 6,Yes,Positive trajectory
+V098,Jaipur,Sanganer,SCH_001,2024-05-10,Priya Sharma,4,Class 1,Yes,Strong primary section
+V099,Jaipur,Sanganer,SCH_001,2024-08-05,Anil Verma,5,Class 2,Yes,Excellent teaching observed
+V100,Jaipur,Amber,SCH_002,2024-06-08,Ramesh Kumar,3,Class 5,Yes,Needs continued work
+V101,Jaipur,Amber,SCH_002,2024-09-12,Anil Verma,4,Class 4,Yes,Good recovery
+V102,Jaipur,Chaksu,SCH_003,2024-07-05,Priya Sharma,5,Class 5,Yes,Outstanding visit
+V103,Jaipur,Chaksu,SCH_003,2024-10-20,Anil Verma,5,Class 6,Yes,Model school for district
+V104,Jaipur,Sanganer,SCH_004,2024-06-10,Ramesh Kumar,2,Class 5,No,Substitute teacher struggling
+V105,Jaipur,Sanganer,SCH_004,2024-09-08,Priya Sharma,3,Class 3,Yes,Some progress made
+V106,Jaipur,Amber,SCH_005,2024-07-25,Anil Verma,4,Class 1,Yes,Consistent across grades
+V107,Jaipur,Amber,SCH_005,2024-11-15,Ramesh Kumar,5,Class 2,Yes,Excellent primary section
+V108,Udaipur,Girwa,SCH_006,2024-08-15,Vikram Singh,4,Class 5,Yes,Good mid-year progress
+V109,Udaipur,Girwa,SCH_006,2024-12-20,Sunita Meena,4,Class 2,Yes,Solid year-end
+V110,Udaipur,Mavli,SCH_007,2024-07-12,Vikram Singh,5,Class 5,Yes,Exceptional standards
+V111,Udaipur,Mavli,SCH_007,2024-10-25,Sunita Meena,5,Class 8,Yes,District benchmark
+V112,Udaipur,Vallabhnagar,SCH_008,2024-06-15,Vikram Singh,2,Class 4,Yes,Still struggling
+V113,Udaipur,Vallabhnagar,SCH_008,2024-10-10,Sunita Meena,3,Class 1,Yes,Minor improvements
+V114,Udaipur,Girwa,SCH_009,2024-05-12,Sunita Meena,3,Class 5,Yes,Meeting basic standards
+V115,Udaipur,Girwa,SCH_009,2024-08-18,Vikram Singh,3,Class 2,Yes,Consistent average
+V116,Udaipur,Mavli,SCH_010,2024-07-22,Sunita Meena,5,Class 10,Yes,Excellent board prep
+V117,Udaipur,Mavli,SCH_010,2024-12-22,Vikram Singh,5,Class 8,Yes,Year-end excellence
+V118,Jodhpur,Mandore,SCH_011,2024-08-15,Kavita Joshi,4,Class 7,Yes,Strong performance
+V119,Jodhpur,Mandore,SCH_011,2024-10-22,Deepak Rathore,5,Class 8,Yes,Excellent progress
+V120,Jodhpur,Bilara,SCH_012,2024-07-12,Deepak Rathore,3,Class 5,Yes,Average but stable
+V121,Jodhpur,Bilara,SCH_012,2024-11-08,Kavita Joshi,4,Class 2,Yes,Good improvement Q4
+V122,Jodhpur,Luni,SCH_013,2024-06-18,Kavita Joshi,2,Class 4,No,Teacher absent again
+V123,Jodhpur,Luni,SCH_013,2024-10-15,Deepak Rathore,3,Class 1,Yes,Power issue resolved
+V124,Jodhpur,Mandore,SCH_014,2024-05-18,Deepak Rathore,4,Class 5,Yes,Good community ties
+V125,Jodhpur,Mandore,SCH_014,2024-08-25,Kavita Joshi,4,Class 2,Yes,Library program success
+V126,Jodhpur,Bilara,SCH_015,2024-07-30,Deepak Rathore,3,Class 7,Yes,Upper primary focus needed
+V127,Jodhpur,Bilara,SCH_015,2024-11-05,Kavita Joshi,4,Class 8,Yes,TLM usage improving
+V128,Jaipur,Sanganer,SCH_001,2024-11-20,Ramesh Kumar,5,Class 5,Yes,Year-end high performance
+V129,Jaipur,Amber,SCH_002,2024-12-08,Priya Sharma,4,Class 1,Yes,Strong finish to year
+V130,Jaipur,Sanganer,SCH_004,2024-12-22,Anil Verma,3,Class 2,Yes,Slow but improving
+V131,Udaipur,Girwa,SCH_009,2024-11-10,Vikram Singh,4,Class 1,Yes,Good end-of-year push
+V132,Udaipur,Vallabhnagar,SCH_008,2024-12-18,Sunita Meena,3,Class 2,Yes,Best score yet recorded
+V133,Jodhpur,Bilara,SCH_012,2024-12-20,Deepak Rathore,4,Class 3,Yes,Improved significantly
+V134,Jodhpur,Luni,SCH_013,2024-12-22,Deepak Rathore,3,Class 2,Yes,Maintaining improvement
+V135,Jaipur,Chaksu,SCH_003,2024-11-15,Ramesh Kumar,5,Class 8,Yes,Consistent excellence
+V136,Udaipur,Mavli,SCH_007,2024-12-12,Vikram Singh,5,Class 6,Yes,Best in state performance
+V137,Jodhpur,Mandore,SCH_014,2024-11-28,Deepak Rathore,5,Class 3,Yes,Excellent community model
+V138,Jaipur,Amber,SCH_005,2024-12-20,Priya Sharma,5,Class 3,Yes,Outstanding year-end review
