@@ -530,6 +530,7 @@
       "section": "Section 4: Closing",
       "title": "The Next Layer: Agents",
       "image": "assets/4.3a-agent-layer.svg",
+      "imagePosition": "right",
       "imageRevealOrder": 0,
       "text": "<p><strong>One more layer: Agents</strong></p><p>An agent is like giving a capable employee not just a task, but a <strong>goal</strong> and <strong>permission to figure out the steps</strong>.</p><ul><li><strong>Prompt:</strong> \"Write a summary of this document\"</li><li><strong>Agent:</strong> \"Research competitors and prepare a report\"</li></ul><p><em>The agent decides what to search, what to read, how to structure — and does it.</em></p>"
     },
