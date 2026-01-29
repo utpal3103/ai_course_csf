@@ -494,6 +494,7 @@
       "section": "Section 4: Closing",
       "title": "Building on What We Know",
       "image": "assets/4.2a-layers-stack.svg",
+      "imagePosition": "right",
       "imageRevealOrder": 1,
       "text": "<p><strong>Remember from Section 1:</strong></p><ul><li><strong>Model</strong> — The engine (GPT-4, Claude, Gemini)</li><li><strong>Application</strong> — The interface (ChatGPT, Claude.ai, Perplexity)</li></ul><p>Let's add one more layer:</p><ul><li><strong>Capabilities</strong> — What the app can do beyond just chat</li></ul>"
     },
